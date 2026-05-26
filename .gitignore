@@ -1,0 +1,20 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+*.log
+*.err
+*.tmp
+
+# Local release smoke output should be regenerated, not committed.
+Verification/**/*.jsonl
+Verification/**/*.log
+Verification/**/*.out
+Verification/**/*.err
+
+# Credentials and local auth material.
+auth.json
+*.auth.json
+*.pem
+*.p12
+*.key

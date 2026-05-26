@@ -1,0 +1,15 @@
+{
+  "originHash" : "df2ea59a813287502725e550870c2d6c4d2feff771dff10ebc2e50a0ef278a92",
+  "pins" : [
+    {
+      "identity" : "providers-soa",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/axiom-orient/providers-soa.git",
+      "state" : {
+        "revision" : "db1c3114dde526f59390d20e8ccb2f137b601bd8",
+        "version" : "0.2.0"
+      }
+    }
+  ],
+  "version" : 3
+}
